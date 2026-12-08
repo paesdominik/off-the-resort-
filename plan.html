@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Plan my trip · Off the Resort</title>
+<link rel="alternate" hreflang="en" href="plan.html"><link rel="alternate" hreflang="de" href="de/plan.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<header class="sitehead">
+  <div class="wrap bar">
+    <a class="mark" href="index.html">Off the <em>Resort</em></a>
+    <div class="lang" aria-label="Language"><a href="plan.html" aria-current=true lang="en">EN</a><span aria-hidden="true">/</span><a href="de/plan.html"  lang="de">DE</a></div>
+    <a class="btn small" href="plan.html" aria-current=page>Plan my trip</a>
+  </div>
+  <nav class="wrap" aria-label="Main"><a href="index.html">Home</a><a href="tailor-made.html">Tailor-made trips</a><a href="ideas.html">Ideas for your next adventure</a><a href="personal-trips.html">Personal trips</a><a href="about.html">About us</a><a href="faq.html">FAQ</a></nav>
+</header>
+<main>
+
+<section class="imghero " style="--pos:50% 52%;--mpos:50% 50%"><img src="img/plan-sunrise.jpg" alt="Sunrise over the ocean with gentle waves"><div class="wrap"><h1 class="xl">Plan<br><em>my trip.</em></h1><p class="lede">Tell us about the trip you keep putting off. We&#x27;ll reply within two working days to set up a free call.</p></div></section>
+<section class="band tight"><div class="wrap split top">
+  <div><ol class="rules c1"><li><span class="n">01</span><h3>You send this form</h3><p>A few details are enough. Rough ideas are welcome.</p></li><li><span class="n">02</span><h3>We have a free call</h3><p>Twenty minutes to understand how you like to travel.</p></li><li><span class="n">03</span><h3>You get a proposal</h3><p>Scope, timeline and planning fee, before you commit.</p></li></ol></div>
+  <form class="enq" id="enq">
+    <label>Name<input name="name" required autocomplete="name"></label>
+    <label>Email<input name="email" type="email" required autocomplete="email"></label>
+    <label>Where would you like to go?<input name="dest" placeholder="A country, a region, or not sure yet"></label>
+    <label>When, and for how long?<input name="when" placeholder="For example March, three weeks"></label>
+    <label>Who's travelling?<select name="who"><option>Just me</option><option>Two of us</option><option>Family</option><option>Friends or a small group</option></select></label>
+    <label>Budget per person, excluding flights<select name="budget"><option>Not sure yet</option><option>Under A$3,000</option><option>A$3,000 to 6,000</option><option>A$6,000 to 10,000</option><option>Over A$10,000</option></select></label>
+    <fieldset class="full"><legend>What should the trip be about?</legend><div class="chips"><label><input type="checkbox" name="style" value="Culture">Culture</label><label><input type="checkbox" name="style" value="Nature and hiking">Nature and hiking</label><label><input type="checkbox" name="style" value="Food">Food</label><label><input type="checkbox" name="style" value="Beaches">Beaches</label><label><input type="checkbox" name="style" value="Surf">Surf</label><label><input type="checkbox" name="style" value="Wildlife">Wildlife</label><label><input type="checkbox" name="style" value="Slow and relaxed">Slow and relaxed</label><label><input type="checkbox" name="style" value="A touch of luxury">A touch of luxury</label></div></fieldset>
+    <label class="full">Anything else?<textarea name="more" placeholder="Dream moments, things to avoid, the pace you like"></textarea></label>
+    <div class="full"><button class="btn" type="submit">Send enquiry</button></div>
+    <p class="full ok" role="status" hidden></p>
+  </form>
+</div></section>
+
+</main>
+<footer class="band foot"><div class="wrap">
+  <div class="fgrid">
+    <div><a class="mark" href="index.html">Off the <em>Resort</em></a><p>Tailor-made travel planning by Dominik Paes and Ximena Rosas.</p></div>
+    <div><b>Explore</b><a href="index.html">Home</a><a href="tailor-made.html">Tailor-made trips</a><a href="ideas.html">Ideas for your next adventure</a><a href="personal-trips.html">Personal trips</a><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="plan.html">Plan my trip</a></div>
+    <div><b>Contact</b><span>hello@offtheresort.travel</span><span>Dominik Paes &amp; Ximena Rosas</span><a href="https://instagram.com">Instagram</a><a href="https://tiktok.com">TikTok</a></div>
+    <div><b>Travel notes</b><p>One idea for your next trip, once a month.</p>
+      <form class="news" data-msg="Preview only. Connect this to your email tool to start the funnel."><label class="sr" for="nm">Email</label><input id="nm" type="email" required placeholder="Email address"><button class="btn small" type="submit">Subscribe</button></form><p class="formmsg" aria-live="polite"></p></div>
+  </div>
+  <div class="legal"><span>© 2026 Off the Resort</span><span>Terms</span><span>Privacy</span><span>Planning disclaimer</span><span>Working name</span></div>
+</div></footer>
+<script>window.OK_MSG="Thank you, {n}. This is a preview, so nothing was sent yet. Once the form is connected, your enquiry will arrive by email and you'll get a confirmation.";</script>
+<script src="site.js"></script>
+</body>
+</html>
