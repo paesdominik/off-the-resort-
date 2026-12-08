@@ -194,12 +194,20 @@ details p{color:var(--mute);padding-bottom:20px;margin:0}
 }
 /* side layout: photo on the right, softly faded into a dark background, text on the left */
 @media(min-width:701px){
-  .imghero.side,.imgband.side{background:#3d2b1f}
+  .imghero.side{background:var(--sidebg,#3d2b1f)}
+  .imgband.side{background:#3d2b1f}
   .imgband.side.green{background:#1f2a1c}
-  .imghero.side>img,.imgband.side>img{left:auto;right:0;width:62%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)}
+  .imghero.side>img,.imgband.side>img{left:auto;right:0;width:58%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)}
   .imghero.side::after,.imgband.side::after{background:none}
   .imghero.side .wrap>*{max-width:min(46%,640px)}
   .imgband.side .statement{max-width:min(44%,18ch)}
 }
 @media(max-width:700px){.imghero::after{background:linear-gradient(180deg,rgba(28,18,10,.6) 0%,rgba(28,18,10,.5) 55%,rgba(28,18,10,.42) 80%,rgba(28,18,10,.15) 100%)}}
 .cta{border-top:0}.foot.white{background:var(--bg)}
+@media(min-width:701px){
+  .imghero.side h1.xl{font-size:clamp(40px,4.9vw,76px);hyphens:manual;overflow-wrap:normal}
+  .imghero.side h1.xl:lang(de){hyphens:auto}
+}
+@media(min-width:701px){.imghero.side h1.xl:lang(de){font-size:clamp(36px,4.1vw,62px)}}
+@media(min-width:701px){.imghero.side .wrap>*{max-width:min(50%,680px)}}
+@media(min-width:701px){.imghero.side h1.xl:lang(de){hyphens:manual}}
