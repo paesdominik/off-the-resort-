@@ -267,5 +267,3 @@ details p{color:var(--mute);padding-bottom:20px;margin:0}
 .gate-f[hidden],.gate-ok[hidden]{display:none}
 .tile .go{background:rgba(30,20,12,.42);border-color:rgba(251,247,238,.85)}
 .statgrid dt{font-size:clamp(48px,5.6vw,88px);white-space:nowrap}
-.fgrid{grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr))}
-@media(max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
