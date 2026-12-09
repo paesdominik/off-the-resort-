@@ -5,11 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Reise planen · Off the Resort</title>
+<meta name="description" content="Erzähl uns von der Reise, die du schon so lange aufschiebst. Wir melden uns innerhalb von zwei Werktagen.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Off the Resort"><meta property="og:title" content="Reise planen · Off the Resort"><meta property="og:description" content="Erzähl uns von der Reise, die du schon so lange aufschiebst. Wir melden uns innerhalb von zwei Werktagen."><meta property="og:locale" content="de_DE"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="en" href="../plan.html"><link rel="alternate" hreflang="de" href="plan.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
-<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <header class="sitehead">
@@ -18,14 +20,14 @@
     <div class="lang" aria-label="Language"><a href="../plan.html"  lang="en">EN</a><span aria-hidden="true">/</span><a href="plan.html" aria-current=true lang="de">DE</a></div>
     <a class="btn small" href="plan.html" aria-current=page>Reise planen</a>
   </div>
-  <nav class="wrap" aria-label="Main"><a href="index.html">Start</a><a href="tailor-made.html">Maßgeschneiderte Reisen</a><a href="ideas.html">Ideen für dein nächstes Abenteuer</a><a href="personal-trips.html">Unsere Reisen</a><a href="about.html">Über uns</a><a href="faq.html">FAQ</a></nav>
+  <nav class="wrap" aria-label="Main"><a href="index.html">Start</a><a href="tailor-made.html">Maßgeschneiderte Reisen</a><a href="destinations.html">Reiseziele</a><a href="about.html">Über uns</a><a href="faq.html">FAQ</a></nav>
 </header>
 <main>
 
-<section class="imghero side" style="--pos:50% 50%;--mpos:50% 50%;--sidebg:rgb(47,38,29)"><img src="../img/plan-sunrise.jpg" alt="Sonnenaufgang über dem Meer mit sanften Wellen"><div class="wrap"><h1 class="xl">Plane<br><em>deine Reise.</em></h1><p class="lede">Erzähl uns von der Reise, die du schon so lange aufschiebst. Wir melden uns innerhalb von zwei Werktagen für ein kostenloses Gespräch.</p></div></section>
+<section class="imghero side" style="--pos:50% 50%;--mpos:50% 50%;--sidebg:rgb(47,38,29)"><img src="../img/plan-sunrise.webp" alt="Sonnenaufgang über dem Meer mit sanften Wellen" width="1350" height="1800" style="object-position:50% 50%" fetchpriority="high" decoding="async"><div class="wrap"><h1 class="xl">Plane<br><em>deine Reise.</em></h1><p class="lede">Erzähl uns von der Reise, die du schon so lange aufschiebst. Wir melden uns innerhalb von zwei Werktagen für ein kostenloses Gespräch.</p></div></section>
 <section class="band tight"><div class="wrap split top">
   <div><ol class="rules c1"><li><span class="n">01</span><h3>Du schickst das Formular</h3><p>Ein paar Angaben reichen. Grobe Ideen sind willkommen.</p></li><li><span class="n">02</span><h3>Wir sprechen kostenlos</h3><p>Zwanzig Minuten, um zu verstehen, wie du gerne reist.</p></li><li><span class="n">03</span><h3>Du bekommst ein Angebot</h3><p>Umfang, Zeitplan und Planungsgebühr, bevor du dich festlegst.</p></li></ol></div>
-  <form class="enq" id="enq">
+  <form class="enq" id="enq" data-form="enquiry">
     <label>Name<input name="name" required autocomplete="name"></label>
     <label>E-Mail<input name="email" type="email" required autocomplete="email"></label>
     <label>Wohin möchtest du?<input name="dest" placeholder="Ein Land, eine Region oder noch unklar"></label>
@@ -34,6 +36,7 @@
     <label>Budget pro Person, ohne Flüge<select name="budget"><option>Noch unklar</option><option>Unter 2.000 €</option><option>2.000 bis 4.000 €</option><option>4.000 bis 6.000 €</option><option>Über 6.000 €</option></select></label>
     <fieldset class="full"><legend>Worum soll es auf der Reise gehen?</legend><div class="chips"><label><input type="checkbox" name="style" value="Kultur">Kultur</label><label><input type="checkbox" name="style" value="Natur und Wandern">Natur und Wandern</label><label><input type="checkbox" name="style" value="Essen">Essen</label><label><input type="checkbox" name="style" value="Strände">Strände</label><label><input type="checkbox" name="style" value="Surfen">Surfen</label><label><input type="checkbox" name="style" value="Tiere">Tiere</label><label><input type="checkbox" name="style" value="Langsam und entspannt">Langsam und entspannt</label><label><input type="checkbox" name="style" value="Ein Hauch Luxus">Ein Hauch Luxus</label></div></fieldset>
     <label class="full">Sonst noch etwas?<textarea name="more" placeholder="Traummomente, Dinge, die du vermeiden willst, dein Wunschtempo"></textarea></label>
+    <label class="consent full"><input type="checkbox" name="consent" required> <span>Ich bin einverstanden, dass meine Angaben zur Beantwortung meiner Anfrage verwendet werden. <a href="privacy.html">Datenschutz</a></span></label>
     <div class="full"><button class="btn" type="submit">Anfrage senden</button></div>
     <p class="full ok" role="status" hidden></p>
   </form>
@@ -43,14 +46,28 @@
 <footer class="band foot"><div class="wrap">
   <div class="fgrid">
     <div><a class="mark" href="index.html">Off the <em>Resort</em></a><p>Maßgeschneiderte Reiseplanung von Dominik Paes und Ximena Rosas.</p></div>
-    <div><b>Entdecken</b><a href="index.html">Start</a><a href="tailor-made.html">Maßgeschneiderte Reisen</a><a href="ideas.html">Ideen für dein nächstes Abenteuer</a><a href="personal-trips.html">Unsere Reisen</a><a href="about.html">Über uns</a><a href="faq.html">FAQ</a><a href="plan.html">Reise planen</a></div>
+    <div><b>Entdecken</b><a href="index.html">Start</a><a href="tailor-made.html">Maßgeschneiderte Reisen</a><a href="destinations.html">Reiseziele</a><a href="about.html">Über uns</a><a href="faq.html">FAQ</a><a href="plan.html">Reise planen</a></div>
     <div><b>Kontakt</b><span>hello@offtheresort.travel</span><span>Dominik Paes &amp; Ximena Rosas</span><a href="https://instagram.com">Instagram</a><a href="https://tiktok.com">TikTok</a></div>
     <div><b>Reisenotizen</b><p>Einmal im Monat eine Idee für deine nächste Reise.</p>
-      <form class="news" data-msg="Nur Vorschau. Verbinde das Formular mit deinem E-Mail-Tool, um den Funnel zu starten."><label class="sr" for="nm">Email</label><input id="nm" type="email" required placeholder="E-Mail-Adresse"><button class="btn small" type="submit">Anmelden</button></form><p class="formmsg" aria-live="polite"></p></div>
+      <form class="news" data-form="newsletter"><label class="sr" for="nm">Email</label><input id="nm" name="email" type="email" required placeholder="E-Mail-Adresse"><button class="btn small" type="submit">Anmelden</button>
+      <label class="consent"><input type="checkbox" name="consent" required> <span>Schickt mir den Reiseplan und die monatlichen Reisenotizen. Ich kann mich jederzeit abmelden. <a href="../privacy.html">Datenschutz</a></span></label></form><p class="formmsg" aria-live="polite"></p></div>
   </div>
-  <div class="legal"><span>© 2026 Off the Resort</span><span>AGB</span><span>Datenschutz</span><span>Haftungshinweis</span><span>Arbeitstitel</span></div>
+  <div class="legal"><span>© 2026 Off the Resort</span><a href="privacy.html">Datenschutz</a><a href="impressum.html">Impressum</a></div>
 </div></footer>
-<script>window.OK_MSG='Danke, {n}. Das ist eine Vorschau, es wurde noch nichts gesendet. Sobald das Formular verbunden ist, kommt deine Anfrage per E-Mail an und du erhältst eine Bestätigung.';</script>
+<dialog class="gate" id="gate" aria-labelledby="gate-t">
+  <form method="dialog" class="gate-x"><button aria-label="Schließen">×</button></form>
+  <h2 id="gate-t">Den kompletten Reiseplan erhalten</h2>
+  <p>Gib deine E-Mail-Adresse ein und wir schicken dir den kompletten Tag-für-Tag-Plan für <b data-trip></b>, dazu unsere monatlichen Reisenotizen.</p>
+  <form class="gate-f" data-form="itinerary">
+    <input type="hidden" name="trip">
+    <label class="sr" for="gm">Email</label><input id="gm" name="email" type="email" required autocomplete="email" placeholder="E-Mail-Adresse">
+    <label class="consent"><input type="checkbox" name="consent" required> <span>Schickt mir den Reiseplan und die monatlichen Reisenotizen. Ich kann mich jederzeit abmelden. <a href="../privacy.html">Datenschutz</a></span></label>
+    <button class="btn" type="submit">Reiseplan zuschicken</button>
+  </form>
+  <div class="gate-ok" hidden></div>
+</dialog>
+<script>window.TXT={"ok": "Danke, {n}. Wir melden uns innerhalb von zwei Werktagen für dein kostenloses Gespräch.", "news_ok": "Danke! Du bist dabei.", "gate_ok": "Danke! Schau in dein Postfach: Der Reiseplan für {trip} ist unterwegs.", "gate_ok_pdf": "Danke! Hier ist dein Reiseplan.", "gate_dl": "Reiseplan öffnen (PDF)", "preview": "Nur Vorschau: Dieses Formular ist noch nicht verbunden, es wurde nichts gesendet."};</script>
 <script src="../site.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

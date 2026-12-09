@@ -219,3 +219,51 @@ details p{color:var(--mute);padding-bottom:20px;margin:0}
   .imghero.side h1.xl:lang(de){font-size:clamp(32px,3.7vw,58px)}
   .imghero.side .lede{font-size:clamp(16px,1.35vw,19px)}
 }
+
+/* ---------- round 2026-12-09 ---------- */
+/* page header never animates */
+.js main>section:first-child>.wrap,.js main>section:first-child>figure{opacity:1!important;transform:none!important;transition:none!important}
+
+/* stats */
+.stats{padding-block:clamp(48px,6vw,88px)}
+.statgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,64px);margin:0}
+.statgrid dt{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(56px,7vw,104px);line-height:.95;letter-spacing:-.01em;color:var(--ink)}
+.statgrid dd{margin:14px 0 0;color:var(--mute);font-size:clamp(16px,1.4vw,19px);max-width:22ch}
+@media(max-width:700px){.statgrid{grid-template-columns:1fr}}
+
+/* three ways as cards */
+.ways{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,40px)}
+.ways a{display:flex;flex-direction:column;height:100%;text-decoration:none;background:var(--alt);border-top:1px solid var(--ink);transition:transform .3s}
+.ways a:hover{transform:translateY(-3px)}.ways a:hover h3{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.ways .pic{margin:0}.ways .n{margin:22px 24px 12px}.ways h3{margin:0 24px 10px}.ways p{margin:0 24px 18px;color:var(--mute);flex:1}
+.ways .price-tag{margin:0 24px 26px;align-self:flex-start;border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:500}
+@media(max-width:900px){.ways{grid-template-columns:1fr}}
+
+/* two-column rules + small notes */
+.rules.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:900px){.rules.c2{grid-template-columns:1fr}}
+.note2{margin-top:10px!important;font-size:13px;color:var(--ink)!important;font-weight:500}
+
+/* consent checkboxes */
+.consent{display:flex!important;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--mute);line-height:1.5;margin-top:4px}
+.consent input{margin-top:3px;accent-color:var(--ink);flex:none;width:16px;height:16px}
+.consent a{color:var(--ink)}
+.news .consent{flex-basis:100%}
+
+/* email gate */
+.gate{border:0;padding:clamp(28px,4vw,48px);max-width:520px;width:calc(100% - 32px);background:var(--bg);color:var(--ink);box-shadow:0 30px 80px -20px rgba(30,20,12,.45)}
+.gate::backdrop{background:rgba(30,20,12,.55);backdrop-filter:blur(3px)}
+.gate h2{font-size:clamp(28px,3vw,38px);margin:0 0 14px}
+.gate p{color:var(--mute)}.gate p b{color:var(--ink);font-weight:600}
+.gate-f{display:grid;gap:16px;margin-top:20px}
+.gate-f input[type=email]{font:16px Inter,sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line);padding:10px 0;min-height:46px}
+.gate-f .btn{justify-self:start}
+.gate-x{position:absolute;top:10px;right:10px;margin:0}.gate-x button{width:44px;height:44px;border:0;background:transparent;font-size:28px;color:var(--ink);cursor:pointer}
+.gate-ok{margin-top:18px}.gate-ok p{color:var(--ink)}
+.tile .go{cursor:pointer;font:13.5px Inter,sans-serif;background:rgba(30,20,12,.15)}
+
+/* legal stub pages */
+.stub{margin:24px 0;padding-left:1.2em;max-width:62ch}.stub li{margin:6px 0}
+.gate-f[hidden],.gate-ok[hidden]{display:none}
+.tile .go{background:rgba(30,20,12,.42);border-color:rgba(251,247,238,.85)}
+.statgrid dt{font-size:clamp(48px,5.6vw,88px);white-space:nowrap}

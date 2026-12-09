@@ -1,3 +1,25 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/ideas",
+      "destination": "/destinations#library",
+      "permanent": true
+    },
+    {
+      "source": "/personal-trips",
+      "destination": "/destinations",
+      "permanent": true
+    },
+    {
+      "source": "/de/ideas",
+      "destination": "/de/destinations#library",
+      "permanent": true
+    },
+    {
+      "source": "/de/personal-trips",
+      "destination": "/de/destinations",
+      "permanent": true
+    }
+  ]
 }
