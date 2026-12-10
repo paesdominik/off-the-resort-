@@ -1,8 +1,11 @@
 /* Off the Resort – site script
-   FORM_ENDPOINT: paste one form-service address here (e.g. a Formspree form URL like
-   "https://formspree.io/f/xxxxxxx"). Every form – enquiry, newsletter and itinerary requests –
-   is then sent there, with a "form" field saying which one it was. Empty = preview mode, nothing is sent. */
-const FORM_ENDPOINT = "";
+   Formspree forms. Each form on the site sends to the address matching its data-form name.
+   Leave an address empty to put that form back into preview mode (nothing is sent). */
+const FORMS = {
+  enquiry: "https://formspree.io/f/mdezawnb",      // "Plan my trip" page
+  newsletter: "https://formspree.io/f/xrpkeyga",   // footer sign-up: itinerary updates
+  itinerary: "https://formspree.io/f/xrpkeyga"     // future itinerary requests, same list
+};
 
 document.documentElement.classList.add("js");
 {
@@ -10,13 +13,17 @@ document.documentElement.classList.add("js");
   const fill = (s, o) => String(s || "").replace(/\{(\w+)\}/g, (_, k) => (o[k] ?? ""));
 
   async function send(form) {
-    if (!FORM_ENDPOINT) return "preview";
+    const endpoint = FORMS[form.dataset.form];
+    if (!endpoint) return "preview";
     const data = new FormData(form);
     data.append("form", form.dataset.form || "form");
     data.append("page", location.pathname);
     data.append("language", document.documentElement.lang);
+    data.append("_subject", form.dataset.form === "enquiry"
+      ? "New trip enquiry" + (form.elements.name && form.elements.name.value ? " from " + form.elements.name.value : "")
+      : "New itinerary-updates sign-up");
     try {
-      const r = await fetch(FORM_ENDPOINT, { method: "POST", body: data, headers: { Accept: "application/json" } });
+      const r = await fetch(endpoint, { method: "POST", body: data, headers: { Accept: "application/json" } });
       return r.ok ? "ok" : "error";
     } catch (e) { return "error"; }
   }
@@ -27,7 +34,7 @@ document.documentElement.classList.add("js");
     e.preventDefault();
     const m = f.parentElement.querySelector(".formmsg");
     const st = await send(f);
-    if (m) m.textContent = (T.news_ok || "") + note(st);
+    if (m) m.textContent = st === "error" ? (T.err || "") : (T.news_ok || "") + note(st);
     if (st !== "error") f.reset();
   }));
 
@@ -41,7 +48,8 @@ document.documentElement.classList.add("js");
       const ok = enq.querySelector(".ok");
       const st = await send(enq);
       ok.hidden = false;
-      ok.textContent = fill(T.ok, { n: enq.elements.name.value.trim() }) + note(st);
+      ok.textContent = st === "error" ? (T.err || "") : fill(T.ok, { n: enq.elements.name.value.trim() }) + note(st);
+      if (st === "ok") { enq.reset(); enq.querySelector("button[type=submit]").disabled = true; }
     });
   }
 
